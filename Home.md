@@ -1,1 +1,6 @@
-Welcome to the k0_smart_eye wiki!
+# 知识库
+## 知识要点
+
+## 封装源码
+
+## 原理框架
